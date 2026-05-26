@@ -9,7 +9,10 @@
 - 🏗️ Work within an **enterprise-scale Screenplay-pattern automation framework** (Java, Selenium, Serenity BDD, REST Assured) spanning 40+ product modules across 8 multi-tenant environments
 - 🔬 Strong in **API testing, multi-service test orchestration, backend/data validation**, and CI/CD-integrated test execution
 - ☁️ **AWS Certified Cloud Practitioner** — comfortable in AWS-deployed test environments
-- 📍 Based in Islamabad, Pakistan — open to **remote opportunities**
+- 🎓 Completed the full **Serenity Dojo Training Program** by John Ferguson Smart 
+  (creator of Serenity BDD) — ~40 hours covering Java, Design Patterns, BDD, 
+  Cucumber, Selenium, Screenplay Pattern, and REST Assured
+- 📍 Based in Islamabad, Pakistan — open to **remote, hybrid, and on-site opportunities**
 
 ---
 
@@ -52,4 +55,4 @@
 
 ---
 
-⭐ **Open to QA Automation roles — remote & hybrid.** Feel free to reach out!
+⭐ **Open to QA Automation roles** — remote, hybrid, or on-site. Feel free to reach out!
