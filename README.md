@@ -1,18 +1,18 @@
 <h1 align="center">Hi 👋, I'm Hassan Ghafoor</h1>
-<h3 align="center">QA Automation Engineer | Java • Selenium • Serenity BDD • REST Assured</h3>
+<h3 align="center">Senior QA Engineer | Healthcare AI • Playwright • Java • API Automation • k6</h3>
 
 ---
 
 ### 🔧 About Me
 
-- 🧪 **QA Automation Engineer** with 3.5+ years of experience building and maintaining test automation for a cloud-based **enterprise data intelligence platform**
-- 🏗️ Work within an **enterprise-scale Screenplay-pattern automation framework** (Java, Selenium, Serenity BDD, REST Assured) spanning 40+ product modules across 8 multi-tenant environments
+- I compare AI model outputs across healthcare workflows, including medical coding and billing. I use **Playwright** for browser automation and **k6** for load testing.
+- Previously, I spent about four years testing an enterprise data intelligence platform using **Java, Selenium, Serenity BDD and REST Assured**.
 - 🔬 Strong in **API testing, multi-service test orchestration, backend/data validation**, and CI/CD-integrated test execution
 - ☁️ **AWS Certified Cloud Practitioner** — comfortable in AWS-deployed test environments
 - 🎓 Completed the full **Serenity Dojo Training Program** by John Ferguson Smart 
   (creator of Serenity BDD) — ~40 hours covering Java, Design Patterns, BDD, 
   Cucumber, Selenium, Screenplay Pattern, and REST Assured
-- 📍 Based in Islamabad, Pakistan — open to **remote, hybrid, and on-site opportunities**
+- 📍 Based in Lahore, Pakistan — open to **remote, hybrid, and on-site opportunities**
 
 ---
 
@@ -55,4 +55,4 @@
 
 ---
 
-⭐ **Open to QA Automation roles** — remote, hybrid, or on-site. Feel free to reach out!
+Open to **SDET, test automation and AI quality engineering** roles with relocation to Europe or international remote work.
